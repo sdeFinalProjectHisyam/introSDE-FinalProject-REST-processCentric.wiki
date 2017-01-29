@@ -55,10 +55,10 @@ Fetch random quote from Quoteondesign API and uses JSON.
 **Example Response**	
 ```
 {
-  "quote": "Often design departments are viewed as little decoration groups... They'll make everything look pretty. Well, I can tell you, that doesn't work.  ",
-  "author": "Peter Phillips",
-  "id": 407,
-  "permalink": "http://quotesondesign.com/?p=407"
+  "quote": "Be regular and orderly in your life like a bourgeois, so that you may be violent and original in your work.",
+  "author": "Gustave Flaubert",
+  "id": 1577,
+  "permalink": "http://quotesondesign.com/?p=1577"
 }
 ```
 
@@ -72,10 +72,10 @@ Fetch random quote from Foresmatic API and uses JSON.
 **Example Response**	
 ```
 {
-  "quoteLink": "http://forismatic.com/en/6d7cd4081d/",
-  "quoteText": "Nothing ever goes away until it has taught us what we need to know.",
+  "quoteLink": "http://forismatic.com/en/d0e260797c/",
+  "quoteText": "Gratitude is not only the greatest of virtues, but the paren't of all the others.",
   "senderName": "",
-  "quoteAuthor": "Pema Chodron",
+  "quoteAuthor": "Cicero",
   "senderLink": ""
 }
 ```
